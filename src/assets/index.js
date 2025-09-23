@@ -4,7 +4,7 @@ import close from "./svgs/close.svg";
 
 // Skills Icons
 import github from "./Tech_Icons/github.png";
-import javascript from "./tech_Icons/javascript.png";
+import javascript from "./Tech_Icons/javascript.png";
 
 //Project Videos
 import rentifyV from './project_videos/Rentify_Video.mp4';
