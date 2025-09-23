@@ -3,7 +3,7 @@ import menu from "./svgs/menu.svg";
 import close from "./svgs/close.svg";
 
 // Skills Icons
-import github from "./tech_icons/github.png";
+import github from "./Tech_Icons/github.png";
 import javascript from "./tech_icons/javascript.png";
 
 //Project Videos
